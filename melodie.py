@@ -396,6 +396,270 @@ def animace_mi():
             . . # . .
             """)
 
+def animace_interstellar():
+    while hraje[0] == 4:
+        # 1. Černá díra Gargantua
+        basic.show_leds("""
+            . . # . .
+            . # . # .
+            # # . # #
+            . # . # .
+            . . # . .
+            """)
+        if hraje[0] != 4:
+            break
+
+        # 2. Saturn s prstencem
+        basic.show_leds("""
+            . . . . #
+            . # # # .
+            # # # # #
+            . # # # .
+            # . . . .
+            """)
+        if hraje[0] != 4:
+            break
+
+        # 3. Raketa Ranger
+        basic.show_leds("""
+            . . # . .
+            . # # # .
+            . # # # .
+            # # # # #
+            . # . # .
+            """)
+        if hraje[0] != 4:
+            break
+
+        # 4. Hvězdná obloha (1. fáze)
+        basic.show_leds("""
+            # . . . #
+            . . # . .
+            . . . . #
+            # . . . .
+            . . # . .
+            """)
+        if hraje[0] != 4:
+            break
+
+        # 5. Hvězdná obloha (2. fáze)
+        basic.show_leds("""
+            . . # . .
+            # . . . #
+            . . # . .
+            . . . . #
+            # . . . .
+            """)
+        if hraje[0] != 4:
+            break
+
+        # 6. Červí díra
+        basic.show_leds("""
+            # # # # .
+            . . . . #
+            . # # . #
+            . # . . #
+            . # # # .
+            """)
+        if hraje[0] != 4:
+            break
+
+        # 7. Přesýpací hodiny (1. fáze)
+        basic.show_leds("""
+            # # # # #
+            . # # # .
+            . . # . .
+            . # . # .
+            # # # # #
+            """)
+        if hraje[0] != 4:
+            break
+
+        # 8. Přesýpací hodiny (2. fáze)
+        basic.show_leds("""
+            # # # # #
+            . # . # .
+            . . # . .
+            . # # # .
+            # # # # #
+            """)
+        if hraje[0] != 4:
+            break
+
+        # 9. Spirální galaxie
+        basic.show_leds("""
+            . # # # .
+            # . . . .
+            . # # # .
+            . . . . #
+            . # # # .
+            """)
+        if hraje[0] != 4:
+            break
+
+        # 10. Tesseract
+        basic.show_leds("""
+            # # # # #
+            # . # . #
+            # # # # #
+            # . # . #
+            # # # # #
+            """)
+        if hraje[0] != 4:
+            break
+
+        # 11. Přilba astronauta
+        basic.show_leds("""
+            . # # # .
+            # . . . #
+            # . . . #
+            # # # # #
+            . # # # .
+            """)
+        if hraje[0] != 4:
+            break
+
+        # 12. Morseovka z hodinek
+        basic.show_leds("""
+            . . . . .
+            . . . . .
+            # . # . #
+            . . . . .
+            . . . . .
+            """)
+
+def animace_got():
+    while hraje[0] == 5:
+        # 1. Železný trůn
+        basic.show_leds("""
+            # . # . #
+            # # # # #
+            . # # # .
+            . # # # .
+            # # # # #
+            """)
+        if hraje[0] != 5:
+            break
+
+        # 2. Královská koruna
+        basic.show_leds("""
+            . . . . .
+            # . # . #
+            # # # # #
+            # # # # #
+            . . . . .
+            """)
+        if hraje[0] != 5:
+            break
+
+        # 3. Valyrijský meč
+        basic.show_leds("""
+            . . # . .
+            . . # . .
+            . . # . .
+            . # # # .
+            . . # . .
+            """)
+        if hraje[0] != 5:
+            break
+
+        # 4. Rytířský štít
+        basic.show_leds("""
+            # # # # #
+            # # # # #
+            # # # # #
+            . # # # .
+            . . # . .
+            """)
+        if hraje[0] != 5:
+            break
+
+        # 5. Drak (křídla nahoře)
+        basic.show_leds("""
+            # . # . #
+            # # # # #
+            . # # # .
+            . . # . .
+            . # . # .
+            """)
+        if hraje[0] != 5:
+            break
+
+        # 6. Drak (křídla dole)
+        basic.show_leds("""
+            . . # . .
+            . # # # .
+            # # # # #
+            # . # . #
+            . # . # .
+            """)
+        if hraje[0] != 5:
+            break
+
+        # 7. Dračí oheň
+        basic.show_leds("""
+            . . # . .
+            . # # # .
+            # # . # #
+            # # # # #
+            . # # # .
+            """)
+        if hraje[0] != 5:
+            break
+
+        # 8. Zlovlk rodu Starků
+        basic.show_leds("""
+            # . . . #
+            # # . # #
+            # # # # #
+            . # # # .
+            . . # . .
+            """)
+        if hraje[0] != 5:
+            break
+
+        # 9. Hrad Zimohrad
+        basic.show_leds("""
+            # . # . #
+            # # # # #
+            # # . # #
+            # # . # #
+            # # # # #
+            """)
+        if hraje[0] != 5:
+            break
+
+        # 10. Dračí vejce
+        basic.show_leds("""
+            . . # . .
+            . # # # .
+            # # . # #
+            # . # . #
+            . # # # .
+            """)
+        if hraje[0] != 5:
+            break
+
+        # 11. Sněhová vločka (Zima se blíží)
+        basic.show_leds("""
+            # . # . #
+            . # # # .
+            # # # # #
+            . # # # .
+            # . # . #
+            """)
+        if hraje[0] != 5:
+            break
+
+        # 12. Královský pohár
+        basic.show_leds("""
+            # . . . #
+            # # # # #
+            . # # # .
+            . . # . .
+            . # # # .
+            """)
+
 def on_button_pressed_a():
     if hraje[0] != 0:
         return
@@ -597,7 +861,6 @@ def on_button_pressed_b():
     s = q // 4
     dq = q + e
 
-    # 1. část: hlavní motiv Indiana Jonese
     music.play_tone(330, de)
     music.play_tone(349, s)
     music.play_tone(392, q)
@@ -638,7 +901,6 @@ def on_button_pressed_b():
     music.play_tone(587, s)
     music.play_tone(523, h)
 
-    # 2. část: dobrodružný přechod
     music.play_tone(330, de)
     music.play_tone(392, s)
     music.play_tone(349, h + e)
@@ -674,7 +936,6 @@ def on_button_pressed_b():
     music.play_tone(392, h)
     music.rest(q)
 
-    # 3. část: vítězný návrat
     music.play_tone(330, de)
     music.play_tone(349, s)
     music.play_tone(392, q)
@@ -733,7 +994,6 @@ def on_button_pressed_ab():
     music.set_volume(170)
     e = 175
 
-    # Úvod: basová linka v 5/4 rytmu
     music.play_tone(196, e * 3 - 25)
     music.rest(25)
     music.play_tone(196, e * 3)
@@ -757,7 +1017,6 @@ def on_button_pressed_ab():
     music.play_tone(196, e * 3)
     music.play_tone(175, e * 2)
 
-    # 1. část hlavní melodie
     music.play_tone(587, e)
     music.play_tone(466, e)
     music.play_tone(392, e * 6)
@@ -776,7 +1035,6 @@ def on_button_pressed_ab():
     music.play_tone(311, e)
     music.play_tone(349, e)
 
-    # Basový přechod
     music.play_tone(196, e * 3 - 25)
     music.rest(25)
     music.play_tone(196, e * 3)
@@ -788,7 +1046,6 @@ def on_button_pressed_ab():
     music.play_tone(196, e * 3)
     music.play_tone(175, e * 2)
 
-    # 2. část hlavní melodie (vyšší poloha)
     music.play_tone(466, e)
     music.play_tone(392, e)
     music.play_tone(587, e * 6)
@@ -807,7 +1064,6 @@ def on_button_pressed_ab():
     music.play_tone(466, e)
     music.play_tone(523, e)
 
-    # Závěr
     music.play_tone(196, e * 3 - 25)
     music.rest(25)
     music.play_tone(196, e * 3)
@@ -824,6 +1080,174 @@ def on_button_pressed_ab():
         . . # . .
         """)
 
+def on_gesture_shake():
+    if hraje[0] != 0:
+        return
+    hraje[0] = 4
+    control.in_background(animace_interstellar)
+
+    music.set_volume(175)
+    q = 420
+    h = q * 2
+    dh = q * 3
+    e = 185
+
+    music.play_tone(440, q)
+    music.play_tone(659, dh)
+    music.play_tone(494, q)
+    music.play_tone(659, dh)
+    music.play_tone(523, q)
+    music.play_tone(659, dh)
+    music.play_tone(587, q)
+    music.play_tone(659, h)
+    music.play_tone(523, q // 2)
+    music.play_tone(494, q // 2)
+    music.play_tone(440, dh)
+    music.rest(q)
+
+    for i in range(6):
+        music.play_tone(440, e)
+        music.play_tone(659, e)
+    for i in range(6):
+        music.play_tone(494, e)
+        music.play_tone(659, e)
+    for i in range(6):
+        music.play_tone(523, e)
+        music.play_tone(659, e)
+    for i in range(4):
+        music.play_tone(587, e)
+        music.play_tone(659, e)
+    music.play_tone(523, e)
+    music.play_tone(659, e)
+    music.play_tone(494, e)
+    music.play_tone(659, e)
+
+    for i in range(6):
+        music.play_tone(880, e)
+        music.play_tone(659, e)
+    for i in range(6):
+        music.play_tone(988, e)
+        music.play_tone(659, e)
+    for i in range(6):
+        music.play_tone(1047, e)
+        music.play_tone(659, e)
+    for i in range(4):
+        music.play_tone(1175, e)
+        music.play_tone(659, e)
+    music.play_tone(1047, e)
+    music.play_tone(659, e)
+    music.play_tone(988, e)
+    music.play_tone(659, e)
+
+    music.play_tone(880, h)
+    music.play_tone(659, h)
+    music.play_tone(440, dh * 2)
+
+    hraje[0] = 0
+    basic.show_leds("""
+        . . # . .
+        . # . # .
+        # # . # #
+        . # . # .
+        . . # . .
+        """)
+
+def on_logo_pressed():
+    if hraje[0] != 0:
+        return
+    hraje[0] = 5
+    control.in_background(animace_got)
+
+    music.set_volume(175)
+    e = 180        # osminová doba (ms)
+    q = e * 2      # čtvrťová doba (360 ms)
+    dq = e * 3     # čtvrťová s tečkou (540 ms)
+    h = e * 4      # půlová doba (720 ms)
+    dh = e * 6     # celý 3/4 takt (1080 ms)
+
+    # Úvod: ikonický rytmus violoncell (2 takty)
+    for i in range(2):
+        music.play_tone(392, q)
+        music.play_tone(262, q)
+        music.play_tone(311, e)
+        music.play_tone(349, e)
+
+    # 1. část: hlavní téma v c moll
+    music.play_tone(392, dh)
+    music.play_tone(262, dh)
+    music.play_tone(311, e)
+    music.play_tone(349, e)
+    music.play_tone(392, h)
+    music.play_tone(262, dh)
+    music.play_tone(311, e)
+    music.play_tone(349, e)
+    music.play_tone(294, dh + h)
+    music.rest(q)
+
+    music.play_tone(349, dh)
+    music.play_tone(233, dh)
+    music.play_tone(311, e)
+    music.play_tone(294, e)
+    music.play_tone(349, h)
+    music.play_tone(233, dh)
+    music.play_tone(311, e)
+    music.play_tone(294, e)
+    music.play_tone(262, dh + h)
+    music.rest(q)
+
+    # 2. část: vyvrcholení o oktávu výš
+    music.play_tone(784, dh)
+    music.play_tone(523, dh)
+    music.play_tone(622, e)
+    music.play_tone(698, e)
+    music.play_tone(784, h)
+    music.play_tone(523, dh)
+    music.play_tone(622, e)
+    music.play_tone(698, e)
+    music.play_tone(587, dh + h)
+    music.rest(q)
+
+    music.play_tone(698, dh)
+    music.play_tone(466, dh)
+    music.play_tone(622, e)
+    music.play_tone(587, e)
+    music.play_tone(698, h)
+    music.play_tone(466, dh)
+    music.play_tone(622, e)
+    music.play_tone(587, e)
+    music.play_tone(523, dh + h)
+    music.rest(q)
+
+    # 3. část: dramatický most a závěr
+    music.play_tone(415, q)
+    music.play_tone(466, e)
+    music.play_tone(523, dq)
+    music.play_tone(466, q)
+    music.play_tone(415, e)
+    music.play_tone(392, dh)
+
+    music.play_tone(349, q)
+    music.play_tone(392, e)
+    music.play_tone(415, dq)
+    music.play_tone(392, q)
+    music.play_tone(349, e)
+    music.play_tone(311, dh)
+
+    music.play_tone(294, dh)
+    music.play_tone(392, dh)
+    music.play_tone(262, dh * 2)
+
+    hraje[0] = 0
+    basic.show_leds("""
+        # . # . #
+        # # # # #
+        . # # # .
+        . # # # .
+        # # # # #
+        """)
+
 input.on_button_pressed(Button.A, on_button_pressed_a)
 input.on_button_pressed(Button.B, on_button_pressed_b)
 input.on_button_pressed(Button.AB, on_button_pressed_ab)
+input.on_gesture(Gesture.SHAKE, on_gesture_shake)
+input.on_logo_event(TouchButtonEvent.PRESSED, on_logo_pressed)
